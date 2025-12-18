@@ -1,0 +1,38 @@
+body {
+    /* background-color: rgba(red, green, blue, alpha); */
+    background-color: rgb(185, 255, 138);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: brown;
+
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 25px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+.card img {
+    width: 250px;
+    border-radius: 12px;
+}
+
+.card {
+    display: flex;
+    gap: 20px;
+    background-color: aqua;
+    padding: 20px;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 20px ;
+    max-width: 800px;
+    width: 60%;
+}
+.nav button:hover {
+    background-color: bisque;
+    transform: translateY(-2px);
+}
